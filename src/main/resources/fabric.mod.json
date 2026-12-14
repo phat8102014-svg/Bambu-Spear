@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "bamboospear",
+  "version": "${version}",
+  "name": "Bamboo Spear",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.bamboospear.BambooSpearMod"
+    ]
+  },
+  "mixins": [
+    "bamboospear.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

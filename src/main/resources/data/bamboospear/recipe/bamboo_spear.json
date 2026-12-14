@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "  I",
+    " B ",
+    "V  "
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "B": "minecraft:bamboo",
+    "V": "minecraft:vine"
+  },
+  "result": {
+    "id": "bamboospear:bamboo_spear",
+    "count": 1
+  }
+}
